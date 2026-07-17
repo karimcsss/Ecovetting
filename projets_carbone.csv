@@ -1,0 +1,41 @@
+id,type_projet,surface_hectares,budget_usd,duree_annees,est_une_arnaque
+1,Reforestation,500,250000,10,0
+2,Reforestation,4000,15000,2,1
+3,Capture Methane,50,1800000,1,1
+4,Energie Solaire,120,600000,15,0
+5,Conservation Foret,2500,300000,20,0
+6,Reforestation,800,45000,3,1
+7,Capture Methane,30,150000,8,0
+8,Energie Solaire,500,25000,1,1
+9,Conservation Foret,5000,650000,25,0
+10,Reforestation,150,90000,12,0
+11,Capture Methane,10,800000,2,1
+12,Energie Solaire,80,400000,10,0
+13,Conservation Foret,1200,15000,1,1
+14,Reforestation,600,320000,14,0
+15,Energie Solaire,250,1250000,20,0
+16,Capture Methane,45,220000,7,0
+17,Reforestation,3500,50000,4,1
+18,Conservation Foret,800,95000,15,0
+19,Energie Solaire,150,30000,2,1
+20,Capture Methane,60,310000,6,0
+21,Reforestation,450,210000,11,0
+22,Conservation Foret,6000,20000,2,1
+23,Energie Solaire,300,1500000,18,0
+24,Capture Methane,25,120000,5,0
+25,Reforestation,1200,80000,3,1
+26,Conservation Foret,1800,220000,22,0
+27,Energie Solaire,40,200000,8,0
+28,Capture Methane,8,450000,1,1
+29,Reforestation,200,110000,10,0
+30,Conservation Foret,400,50000,12,0
+31,Energie Solaire,600,45000,2,1
+32,Capture Methane,70,350000,9,0
+33,Reforestation,1500,95000,4,1
+34,Conservation Foret,3000,400000,30,0
+35,Energie Solaire,180,900000,15,0
+36,Capture Methane,15,90000,5,0
+37,Reforestation,50,250000,1,1
+38,Conservation Foret,900,110000,14,0
+39,Energie Solaire,220,1100000,17,0
+40,Capture Methane,55,280000,8,0
